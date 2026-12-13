@@ -1,0 +1,1 @@
+# goci-core-starter
